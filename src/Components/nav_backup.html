@@ -1,0 +1,32 @@
+import React from "react";
+
+export default function Navbar({ user, title }) {
+  return (
+    <div className="flex justify-between items-center px-6 py-4 bg-[#0f1537] text-white shadow-md">
+
+      {/* LEFT → Logo */}
+      <h1 className="text-xl font-bold">GenAlpha</h1>
+
+      {/* CENTER → Title */}
+      <h2 className="text-lg font-semibold">{title}</h2>
+
+      {/* RIGHT → User Info */}
+      <div className="flex items-center gap-3">
+
+        {/* Avatar */}
+        <img
+          src="https://i.pravatar.cc/40"
+          alt="user"
+          className="w-10 h-10 rounded-full border-2 border-[#f5c658]"
+        />
+
+        {/* Name + Role */}
+        <div className="text-sm text-right">
+          <p className="font-semibold">{user.name}</p>
+          <p className="text-gray-300 capitalize">{user.role}</p>
+        </div>
+
+      </div>
+    </div>
+  );
+}

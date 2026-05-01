@@ -1,0 +1,30 @@
+.dashboard {
+  background: #0f1537;
+  min-height: 100vh;
+  padding: 20px;
+  color: white;
+}
+
+.grid {
+  display: grid;
+  gap: 20px;
+}
+
+@media (min-width: 768px) {
+  .grid {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+.card {
+  background: #a8e1ec;
+  padding: 20px;
+  border-radius: 10px;
+  color: black;
+}
+
+.card input {
+  width: 100%;
+  margin: 10px 0;
+  padding: 8px;
+}

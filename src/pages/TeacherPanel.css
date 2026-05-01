@@ -1,0 +1,18 @@
+.teacher-layout {
+  display: flex;
+  gap: 40px;
+  padding: 40px;
+}
+
+/* LEFT SIDE (BIG FORM) */
+.form-section {
+  width: 400px;   /* 👈 bigger now */
+}
+
+/* RIGHT SIDE */
+.list-section {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}

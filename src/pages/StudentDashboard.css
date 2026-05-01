@@ -1,0 +1,26 @@
+.dashboard-layout {
+  display: flex;
+  gap: 30px;
+  padding: 30px;
+}
+
+/* LEFT BIG AREA */
+.main-content {
+  flex: 1;
+  background: white;
+  padding: 25px;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+/* COURSE GRID */
+.course-grid {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+/* RIGHT SIDE PANEL */
+.live-panel {
+  width: 300px;
+}

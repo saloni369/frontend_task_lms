@@ -1,0 +1,30 @@
+.live-card {
+  background: #f9fafb;
+  padding: 12px;
+  border-radius: 10px;
+  margin-bottom: 12px;
+}
+
+.live-card h4 {
+  margin: 0;
+}
+
+.live-card p {
+  font-size: 14px;
+  margin: 5px 0;
+}
+
+/* Button */
+.live-btn {
+  width: 100%;
+  padding: 6px;
+  border: none;
+  border-radius: 6px;
+  background: #fbbf24;
+  cursor: pointer;
+}
+
+.live-btn.disabled {
+  background: #ccc;
+  cursor: not-allowed;
+}
